@@ -19,6 +19,7 @@ Modular Avatar / NDMFの配布元も登録してください: `https://vpm.naden
 | パッケージ | ID | 説明 |
 | --- | --- | --- |
 | [VRCLens MA Installer](https://github.com/mii443/vrclens-ma-installer) | `dev.mii.vrclens-ma-installer` | アバター直下でVRCLensを設定し、NDMFビルド時に非破壊で導入します。 |
+| [Variant Mixin](https://github.com/mii443/VariantMixin) | `dev.mii.variant-mixin` | ベースPrefabから派生した複数の衣装Prefab Variantに対し、ギミック導入済みPrefab Variantの差分をNDMFビルド時に非破壊で合成します。 |
 
 VRCLens 1.10.0本体と、任意のVRCLens_Customは別途購入・インポートが必要です。このリポジトリと配布ZIPには、Shinano・VRCLens・VRCLens_Custom等の有料アセット本体のコード・Prefab・画像・アニメーション等を含めません。
 

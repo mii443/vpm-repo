@@ -7,7 +7,7 @@
         "name":"mii",
         "url":"https://github.com/mii443"
     },
-    "description":"VRChat向けツールの配布リポジトリ。VRCLens MA Installerを配布しています。VRCLens本体・カスタマイズは別途購入が必要です。",
+    "description":"VRChat向けツールの配布リポジトリ。VRCLens MA Installer・Variant Mixinを配布しています。VRCLens本体・カスタマイズは別途購入が必要です。",
     "infoLink":{
         "url":"https://github.com/mii443/vpm-repo",
         "text":"View on GitHub"
@@ -21,6 +21,12 @@
                 "https://github.com/mii443/vrclens-ma-installer/releases/download/v0.1.2/dev.mii.vrclens-ma-installer-0.1.2.zip",
                 "https://github.com/mii443/vrclens-ma-installer/releases/download/v0.1.3/dev.mii.vrclens-ma-installer-0.1.3.zip",
                 "https://github.com/mii443/vrclens-ma-installer/releases/download/v0.1.4/dev.mii.vrclens-ma-installer-0.1.4.zip"
+            ]
+        },
+        {
+            "name":"dev.mii.variant-mixin",
+            "releases":[
+                "https://github.com/mii443/VariantMixin/releases/download/v0.1.0/dev.mii.variant-mixin-0.1.0.zip"
             ]
         }
     ]
